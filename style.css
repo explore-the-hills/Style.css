@@ -1,0 +1,105 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body styling */
+body {
+    background-color: #f5f5f5;
+    line-height: 1.6;
+}
+
+/* Header section */
+header {
+    background-image: url('images/hero.jpg'); /* put your hill image inside /images folder using this name */
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    position: relative;
+    color: white;
+}
+
+/* Dark overlay over hero image */
+header::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0,0,0,0.5);
+}
+
+/* Text on top of hero image */
+.header-content {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+.header-content h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+.header-content p {
+    font-size: 20px;
+}
+
+/* Navigation bar */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px 0;
+    background-color: #fff;
+}
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #28a745;
+}
+
+/* Sections */
+section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+/* About and card styling */
+.about {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin: 20px auto;
+    max-width: 900px;
+    padding: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #28a745;
+    color: #fff;
+    border-radius: 4px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+.btn:hover {
+    background-color: #218838;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: #fff;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 14px;
+}
